@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>药品管理 App 原型</title>
+  <link rel="stylesheet" href="assets/css/app.css" />
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <header class="header">
+      <h1>药品管理</h1>
+      <div class="subtitle">家庭 / 诊所 / 门店都可用的库存与效期管理原型</div>
+    </header>
+    <main class="content">
+      <section class="card hero">
+        <div class="badge" style="background:rgba(255,255,255,.18);color:#fff;">今日概览</div>
+        <h2 style="margin:12px 0 6px;">库存健康度 86%</h2>
+        <div class="subtitle">重点关注近效期和低库存药品，优先处理 3 条提醒。</div>
+        <div class="row" style="margin-top:16px;">
+          <div class="stat">
+            <div class="label">药品总数</div>
+            <div class="value">128</div>
+          </div>
+          <div class="stat">
+            <div class="label">库存告急</div>
+            <div class="value">12</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="row">
+        <div class="card">
+          <div class="small">30天内到期</div>
+          <div style="font-size:28px;font-weight:800;margin-top:8px;color:var(--warning);">8</div>
+        </div>
+        <div class="card">
+          <div class="small">待补货</div>
+          <div style="font-size:28px;font-weight:800;margin-top:8px;color:var(--danger);">15</div>
+        </div>
+      </div>
+
+      <div class="section-title"><h2>快捷入口</h2><span>全部功能</span></div>
+      <div class="row">
+        <a class="card" href="pages/inventory.html"><strong>药品台账</strong><div class="small">查看库存与批次</div></a>
+        <a class="card" href="pages/add-drug.html"><strong>新增药品</strong><div class="small">录入入库信息</div></a>
+      </div>
+      <div class="row">
+        <a class="card" href="pages/alerts.html"><strong>预警中心</strong><div class="small">近效期 / 低库存</div></a>
+        <a class="card" href="pages/reports.html"><strong>统计报表</strong><div class="small">库存与消耗趋势</div></a>
+      </div>
+
+      <div class="section-title"><h2>重点提醒</h2><span>处理</span></div>
+      <div class="list">
+        <div class="item">
+          <div class="icon">效</div>
+          <div>
+            <h3>阿莫西林胶囊（0.25g*24）</h3>
+            <p>库存 18 盒，剩余 12 天到期，建议优先出库或提醒处理。</p>
+            <div class="meta">
+              <span class="badge warning">近效期</span>
+              <span class="badge success">A-02 药柜</span>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">缺</div>
+          <div>
+            <h3>布洛芬混悬液</h3>
+            <p>当前库存仅 2 瓶，低于安全阈值 5 瓶，建议补货。</p>
+            <div class="meta">
+              <span class="badge danger">低库存</span>
+              <span class="badge success">儿童常备</span>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">记</div>
+          <div>
+            <h3>最近操作</h3>
+            <p>今日 17:20 完成“维生素C片”入库 30 瓶；16:40 完成“感冒灵颗粒”出库 6 盒。</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="nav">
+      <a href="index.html" data-nav="home"><strong>⌂</strong>首页</a>
+      <a href="pages/inventory.html" data-nav="inventory"><strong>◫</strong>库存</a>
+      <a href="pages/add-drug.html" data-nav="add"><strong>＋</strong>新增</a>
+      <a href="pages/alerts.html" data-nav="alerts"><strong>⚠</strong>预警</a>
+      <a href="pages/reports.html" data-nav="reports"><strong>◔</strong>报表</a>
+    </nav>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

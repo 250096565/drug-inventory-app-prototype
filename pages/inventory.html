@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>药品台账</title>
+  <link rel="stylesheet" href="../assets/css/app.css" />
+</head>
+<body data-page="inventory">
+  <div class="app-shell">
+    <header class="header">
+      <h1>药品台账</h1>
+      <div class="subtitle">按分类、库存、效期快速检索药品</div>
+    </header>
+    <main class="content">
+      <div class="card">
+        <div class="chip-group">
+          <span class="chip">全部</span>
+          <span class="chip">抗生素</span>
+          <span class="chip">儿童药</span>
+          <span class="chip">外用药</span>
+          <span class="chip">近效期</span>
+        </div>
+      </div>
+
+      <div class="list">
+        <div class="item">
+          <div class="icon">阿</div>
+          <div>
+            <h3>阿莫西林胶囊</h3>
+            <p>规格：0.25g*24｜批号：AMX-2402｜供应商：国药</p>
+            <div class="meta">
+              <span class="badge warning">12天到期</span>
+              <span class="badge success">库存 18 盒</span>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">布</div>
+          <div>
+            <h3>布洛芬混悬液</h3>
+            <p>规格：100ml｜位置：儿童药柜 B-01｜安全阈值：5 瓶</p>
+            <div class="meta">
+              <span class="badge danger">库存 2 瓶</span>
+              <span class="badge success">缺货预警</span>
+            </div>
+          </div>
+        </div>
+        <div class="item">
+          <div class="icon">维</div>
+          <div>
+            <h3>维生素C片</h3>
+            <p>规格：100片｜位置：保健区 C-03｜有效期：2027-10-18</p>
+            <div class="meta">
+              <span class="badge success">库存 56 瓶</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="kv"><span class="k">库存总价值</span><strong>¥ 12,860</strong></div>
+        <div class="kv"><span class="k">本月入库批次</span><strong>23</strong></div>
+        <div class="kv"><span class="k">本月出库记录</span><strong>48</strong></div>
+      </div>
+    </main>
+
+    <nav class="nav">
+      <a href="../index.html" data-nav="home"><strong>⌂</strong>首页</a>
+      <a href="inventory.html" data-nav="inventory"><strong>◫</strong>库存</a>
+      <a href="add-drug.html" data-nav="add"><strong>＋</strong>新增</a>
+      <a href="alerts.html" data-nav="alerts"><strong>⚠</strong>预警</a>
+      <a href="reports.html" data-nav="reports"><strong>◔</strong>报表</a>
+    </nav>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

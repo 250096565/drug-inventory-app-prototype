@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>统计报表</title>
+  <link rel="stylesheet" href="../assets/css/app.css" />
+</head>
+<body data-page="reports">
+  <div class="app-shell">
+    <header class="header">
+      <h1>统计报表</h1>
+      <div class="subtitle">库存趋势、消耗分布与采购建议</div>
+    </header>
+    <main class="content">
+      <div class="card">
+        <h3 style="margin-top:0">库存结构</h3>
+        <div class="kv"><span class="k">抗感染类</span><strong>32%</strong></div>
+        <div class="progress"><span style="width:32%"></span></div>
+        <div class="kv"><span class="k">儿童药</span><strong>24%</strong></div>
+        <div class="progress"><span style="width:24%"></span></div>
+        <div class="kv"><span class="k">慢病常备药</span><strong>28%</strong></div>
+        <div class="progress"><span style="width:28%"></span></div>
+        <div class="kv"><span class="k">外用药</span><strong>16%</strong></div>
+        <div class="progress"><span style="width:16%"></span></div>
+      </div>
+
+      <div class="row">
+        <div class="card">
+          <div class="small">本周消耗</div>
+          <div style="font-size:28px;font-weight:800;margin-top:8px;">76</div>
+          <div class="small">单位：盒/瓶/支</div>
+        </div>
+        <div class="card">
+          <div class="small">建议补货</div>
+          <div style="font-size:28px;font-weight:800;margin-top:8px;color:var(--danger);">15</div>
+          <div class="small">含 4 项紧急</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3 style="margin-top:0">采购建议</h3>
+        <div class="list">
+          <div class="item"><div class="icon">采</div><div><h3>布洛芬混悬液</h3><p>建议补货 20 瓶，满足未来 14 天需求。</p></div></div>
+          <div class="item"><div class="icon">采</div><div><h3>感冒灵颗粒</h3><p>建议补货 30 盒，近期周转速度偏快。</p></div></div>
+        </div>
+      </div>
+    </main>
+
+    <nav class="nav">
+      <a href="../index.html" data-nav="home"><strong>⌂</strong>首页</a>
+      <a href="inventory.html" data-nav="inventory"><strong>◫</strong>库存</a>
+      <a href="add-drug.html" data-nav="add"><strong>＋</strong>新增</a>
+      <a href="alerts.html" data-nav="alerts"><strong>⚠</strong>预警</a>
+      <a href="reports.html" data-nav="reports"><strong>◔</strong>报表</a>
+    </nav>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>

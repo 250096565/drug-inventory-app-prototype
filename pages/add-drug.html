@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>新增药品</title>
+  <link rel="stylesheet" href="../assets/css/app.css" />
+</head>
+<body data-page="add">
+  <div class="app-shell">
+    <header class="header">
+      <h1>新增药品</h1>
+      <div class="subtitle">录入药品信息、库存、批次与有效期</div>
+    </header>
+    <main class="content">
+      <div class="card">
+        <div class="form-group">
+          <label class="label">药品名称</label>
+          <input class="input" value="头孢克肟分散片" />
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="label">分类</label>
+            <select class="select"><option>抗感染</option></select>
+          </div>
+          <div class="form-group">
+            <label class="label">单位</label>
+            <select class="select"><option>盒</option></select>
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="label">当前库存</label>
+            <input class="input" value="20" />
+          </div>
+          <div class="form-group">
+            <label class="label">安全阈值</label>
+            <input class="input" value="8" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="label">批号</label>
+            <input class="input" value="CFX-2603-A" />
+          </div>
+          <div class="form-group">
+            <label class="label">存放位置</label>
+            <input class="input" value="A-01 药柜" />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="label">生产日期</label>
+            <input class="input" value="2026-02-10" />
+          </div>
+          <div class="form-group">
+            <label class="label">有效期</label>
+            <input class="input" value="2027-02-10" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="label">供应商</label>
+          <input class="input" value="华润医药" />
+        </div>
+        <div class="form-group">
+          <label class="label">备注</label>
+          <textarea rows="4">演示：支持录入适应症、规格、禁忌提示等信息。</textarea>
+        </div>
+        <button class="button" id="save-demo">保存药品</button>
+        <div style="height:10px"></div>
+        <a class="button secondary" href="inventory.html">查看台账</a>
+      </div>
+    </main>
+
+    <nav class="nav">
+      <a href="../index.html" data-nav="home"><strong>⌂</strong>首页</a>
+      <a href="inventory.html" data-nav="inventory"><strong>◫</strong>库存</a>
+      <a href="add-drug.html" data-nav="add"><strong>＋</strong>新增</a>
+      <a href="alerts.html" data-nav="alerts"><strong>⚠</strong>预警</a>
+      <a href="reports.html" data-nav="reports"><strong>◔</strong>报表</a>
+    </nav>
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
